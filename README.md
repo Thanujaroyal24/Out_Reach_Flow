@@ -1,5 +1,5 @@
-# 🚀 LeadForge AI
-### 🔍 Automated Business Lead Enrichment System
+# 🚀 OutreachFlow
+### 🔍**Focuses on preparing businesses for outreach**
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?logo=pandas)
@@ -289,6 +289,7 @@ This project can be used for:
 Map scraper
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/939e96e5-cd93-4e4f-89fe-d630d81fecef" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9c1f57a9-573c-4ff5-bda0-14f601a1f5d6" />
 
 
 ## Processing
